@@ -248,7 +248,7 @@ def Main() -> None:
     if len(sys.argv) > 1:
         TargetPath = Path(sys.argv[1])
     else:
-        RawPath = input("Path to codebase folder: ").strip().strip('"')
+        RawPath = input("Path to codebase (folder): ").strip().strip('"')
         if readline is not None:
             try:
                 readline.write_history_file(HistoryFile)
@@ -265,7 +265,7 @@ def Main() -> None:
     if IgnorePatterns is None:
         if not AskYesNo(
             "Are you sure to continue? There's no ignore.count file. "
-            "Assets that are in .js, .svg, etc. might also be counted."
+            "Assets that are in .js (e.g FontAwesome JS files), .svg, etc. might also be counted in the total count."
         ):
             print("Aborted.")
             sys.exit(0)
@@ -312,8 +312,8 @@ def Main() -> None:
             print(f"{LineCount:>8}  {FileRelativePath}")
 
     print()
-    print(f"Total files: {TotalFiles}")
-    print(f"Total lines: {TotalLines}")
+    print(f"Total files in this codebase (folder): {TotalFiles}")
+    print(f"Total lines across all files in this codebase (folder): {TotalLines}")
 
 
 if __name__ == "__main__":
