@@ -20,7 +20,7 @@ python main.py /path/to/your/codebase
 ## What it does
 
 - Counts code files only: `.js`, `.dart`, `.html`, `.css`, `.c`, `.asm`
-  and many more. Images, fonts and other resources are skipped.
+  and many more. Images, fonts and other resources are usually skipped.
 - Shows each file's line count, then the total number of files and lines.
 - Never changes anything in your codebase. It only reads. So your codebase is safe, you can inspect the program.
 
